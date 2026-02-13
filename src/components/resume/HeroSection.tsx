@@ -1,4 +1,6 @@
 import { Mail, Phone, MapPin, Calendar, CreditCard, Ruler } from "lucide-react";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import profileImg from "@/profile.jpeg";
 
 const HeroSection = () => {
   return (
@@ -7,8 +9,11 @@ const HeroSection = () => {
       <div className="absolute bottom-10 left-10 w-56 h-56 rounded-full bg-white/5 blur-2xl animate-float" style={{ animationDelay: "3s" }} />
 
       <div className="container mx-auto max-w-5xl flex flex-col md:flex-row items-center gap-10 relative z-10">
-        <div className="w-40 h-40 md:w-52 md:h-52 rounded-full border-4 border-white/30 bg-white/20 flex items-center justify-center shrink-0 overflow-hidden shadow-2xl">
-          <span className="text-5xl text-primary-foreground font-bold select-none">NAS</span>
+        <div className="shrink-0">
+          <Avatar className="w-40 h-40 md:w-52 md:h-52 rounded-full border-4 border-white/30 bg-white/20 overflow-hidden shadow-2xl">
+            <AvatarImage src={profileImg} alt="Nazifa Afrin Sawda" />
+            <AvatarFallback>NAS</AvatarFallback>
+          </Avatar>
         </div>
 
         <div className="text-center md:text-left text-primary-foreground">
